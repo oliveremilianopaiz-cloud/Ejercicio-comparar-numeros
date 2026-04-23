@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    height: 60vh;
+    width: 60vw;
+    background-color: blanchedalmond;
+}
+
+.marcadores{
+    width: 100%;
+    height: 50%;
+    background-color: rgb(245, 208, 160);
+    display: flex;
+}
+
+.usuario{
+    width: 50%;
+    height: 100%;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.usuario .marcadorUsuario{
+    font-size: 60px;
+}
+
+.botonUsuario button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: lightgrey;
+}
+
+.pc{
+    width: 50%;
+    height: 100%;
+    background-color: bisque;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pc .marcadorPc{
+    font-size: 60px;
+}
+
+.botonPc button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: lightgrey;
+}
+
+.resultado{
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+
